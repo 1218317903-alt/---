@@ -1,0 +1,21 @@
+# Third-party reference repository (cloned from https://github.com/MiCode/Notes)
+micode-notes/
+
+# Runtime database and dependencies
+notes-lab/data/
+notes-lab/node_modules/
+node_modules/
+
+# Teacher-provided original materials and templates
+小米便签源码学习指导书.docx
+软件工程项目实践指导书20210903.docx
+软件工程项目实践指导书20210927.docx
+附件1：小米便签泛读笔记模板.docx
+附件2：小米便签精读笔记模板.docx
+附件3：Trustie平台简明手册-V2.5.20161019.1021.pdf
+
+# OS / Editor / Office temp files
+~$*.docx
+~$*.pptx
+.DS_Store
+Thumbs.db
